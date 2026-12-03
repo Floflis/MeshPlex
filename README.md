@@ -29,7 +29,7 @@ Daemon supervision, overlay protocol implementation, discovery/trust lifecycle, 
 - ARMv7, armhf, and RISC-V.
 - RedoxOS and BSD family: FreeBSD, NetBSD, OpenBSD, DragonFly BSD.
 
-CI cross-target checks do not imply native runtime validation or release packaging.
+CI compiles the targets supported by the selected stable Rust toolchain. OpenBSD and DragonFly remain roadmap targets because stable rust-std is not published for them; their build path needs separate investigation. Cross-target checks do not imply native runtime validation or release packaging.
 
 Build/packaging and runtime validation will be tracked separately for each target.
 
